@@ -217,6 +217,22 @@ html,body{background:var(--tz-black);color:var(--tz-cream)}#stage{background:lin
 .cover-slide{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;padding-top:calc(70px*var(--s))!important}
 .launch-cover{display:block;width:auto;height:min(76vh,760px);max-width:72vw;object-fit:contain;border-radius:14px;box-shadow:0 18px 42px rgba(0,0,0,.34);border:3px solid rgba(255,255,255,.82)}
 .cover-title{position:static;transform:none;color:#fff;font-size:clamp(28px,2.8vw,48px);font-weight:800;text-align:center;white-space:nowrap;text-shadow:0 3px 12px rgba(0,0,0,.35);margin-bottom:calc(16px*var(--s))}
+/* typography normalization: every slide uses the front-page type scale */
+:root{--front-title-size:clamp(82px,6.5vw,112px);--front-support-size:clamp(30px,3vw,52px)}
+#intro h1{font-size:var(--front-title-size)!important}
+#intro p{font-size:var(--front-support-size)!important}
+#scene>.sl .h,
+#scene>.sl .t1,
+#scene>.sl .big,
+#scene>.sl .thx{font-size:var(--front-title-size)!important;line-height:1.06!important;max-width:100%!important}
+#scene>.sl .k,
+#scene>.sl .t2,
+#scene>.sl .cover-title{font-size:var(--front-support-size)!important;line-height:1.14!important}
+#scene>.sl .row .txt .k:last-child{font-size:var(--front-support-size)!important}
+#scene>.sl .title-line-one,
+#scene>.sl .title-break{font-size:1em!important;white-space:normal!important}
+#scene>.sl .cover-title{white-space:normal!important;max-width:min(1400px,90vw)!important}
+@keyframes official-reveal{from{opacity:0;transform:translateY(calc(22px*var(--s))) scale(var(--s));filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(var(--s));filter:none}}
 </style></head>
 <body>
 <div id="stage">
