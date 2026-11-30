@@ -224,14 +224,22 @@ html,body{background:var(--tz-black);color:var(--tz-cream)}#stage{background:lin
 #scene>.sl .h,
 #scene>.sl .t1,
 #scene>.sl .big,
-#scene>.sl .thx{font-size:var(--front-title-size)!important;line-height:1.06!important;max-width:100%!important}
+#scene>.sl .thx{font-size:var(--front-title-size)!important;line-height:1.06!important;max-width:1700px!important;min-width:0!important}
 #scene>.sl .k,
 #scene>.sl .t2,
 #scene>.sl .cover-title{font-size:var(--front-support-size)!important;line-height:1.14!important}
 #scene>.sl .row .txt .k:last-child{font-size:var(--front-support-size)!important}
 #scene>.sl .title-line-one,
-#scene>.sl .title-break{font-size:1em!important;white-space:normal!important}
-#scene>.sl .cover-title{white-space:normal!important;max-width:min(1400px,90vw)!important}
+#scene>.sl .title-break{font-size:1em!important;white-space:nowrap!important}
+#scene>.sl .cover-title{white-space:nowrap!important;max-width:1700px!important}
+#s2 .h{margin:0!important}
+#scene>.sl{padding:0 calc(40px*var(--s))!important}
+#scene>.sl>.in{width:min(1700px,calc(100vw / var(--s) - 80px))!important}
+#scene>.sl .row{max-width:min(1800px,calc(100vw / var(--s) - 80px))!important;gap:clamp(30px,3vw,52px)!important}
+#scene>.sl .row .txt{max-width:none!important}
+#scene>.sl img.logo{width:calc(360px / var(--s))!important;max-width:calc(42vw / var(--s))!important}
+.launch-cover{height:min(calc(72vh / var(--s)),calc(780px / var(--s)))!important;max-width:calc(90vw / var(--s))!important}
+#page-bds{width:calc(200px*var(--s))!important;height:calc(200px*var(--s))!important;top:calc(150px*var(--s))!important}
 @keyframes official-reveal{from{opacity:0;transform:translateY(calc(22px*var(--s))) scale(var(--s));filter:blur(4px)}to{opacity:1;transform:translateY(0) scale(var(--s));filter:none}}
 </style></head>
 <body>
